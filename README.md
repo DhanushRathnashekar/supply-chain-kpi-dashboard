@@ -2,6 +2,8 @@
 
 A two-page Power BI dashboard, aligned to the SCOR model, that tracks five supply chain KPIs across 3 product categories and 5 suppliers, with a supplier scorecard, slicers and drill-down.
 
+*Completed as an assigned analysis task during my volunteer Supply Chain Analyst role at Community Dreams Foundation (Oct 2025 – Oct 2026).*
+
 Part of my supply chain analytics portfolio, alongside the [vendor performance dashboard](https://github.com/DhanushRathnashekar/vendor-performance-dashboard) and [procurement spend ABC dashboard](https://github.com/DhanushRathnashekar/procurement-spend-dashboard).
 
 ![Dashboard](dashboard.png)
@@ -42,7 +44,7 @@ Part of my supply chain analytics portfolio, alongside the [vendor performance d
 
 ## Data
 
-Kaggle [Supply Chain Analysis](https://www.kaggle.com/datasets/harshsingh2209/supply-chain-analysis) dataset: 100 SKUs, 24 columns, a beauty products business. It is a public sample dataset, so the findings show the method rather than describe a real company. Built as a deliverable for my volunteer analyst role at Community Dreams Foundation.
+Kaggle [Supply Chain Analysis](https://www.kaggle.com/datasets/harshsingh2209/supply-chain-analysis) dataset: 100 SKUs, 24 columns, a beauty products business. It is a public sample dataset, so the findings show the method rather than describe a real company. 
 
 ## Tools
 
